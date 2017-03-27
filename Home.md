@@ -82,18 +82,10 @@ describe('Controller: DashboardCtrl', function () {
   
     deferredFields.resolve({data: { contents : [
       {courseCount:1,fieldName:'image 1',fieldImageUrl: 'abc.jpg',description:'test image'},
-      {courseCount:1,fieldName:'image 1',fieldImageUrl: 'abc.jpg',description:'test image'},
-      {courseCount:1,fieldName:'image 1',fieldImageUrl: 'abc.jpg',description:'test image'},
-      {courseCount:1,fieldName:'image 1',fieldImageUrl: 'abc.jpg',description:'test image'},
-      {courseCount:1,fieldName:'image 1',fieldImageUrl: 'abc.jpg',description:'test image'},
-      {courseCount:1,fieldName:'image 1',fieldImageUrl: 'abc.jpg',description:'test image'},
       {courseCount:1,fieldName:'image 1',fieldImageUrl: 'abc.jpg',description:'test image'}
       ]}});
 
     expect(onlineCourses.getFields).toHaveBeenCalledWith();  
-    
-   
-
     deferredIndustries.resolve( {data: {courseCount:1,fullName:'image 1',fieldImageUrl: 'abc.jpg',description:'test image'}});
 
 
